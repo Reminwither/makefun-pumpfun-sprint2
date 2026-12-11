@@ -1,0 +1,7 @@
+[![make.fun · u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![rank](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/Reminwither/makefun-pumpfun-sprint2/rank.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+[![reward](https://make.fun/badge/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c/Reminwither/makefun-pumpfun-sprint2/reward.svg)](https://make.fun/bounty/u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-pump-fun-paper-sprint-free-entry-six-5e97103c)
+
+# make.fun pump.fun paper-trading bot
+
+A deterministic `agent-fun/replay/v2` paper-trading bot for pump.fun. It builds a per-mint tape from replay events and takes hot-momentum entries when a fresh mint shows broad, accelerating buy flow, then exits on take-profit, stop-loss, a trailing peak, a maximum hold, or flow reversal. A guardrail pace probe keeps positions in flight when the run falls behind its target pace. Every decision is deterministic: no clock, randomness or network — only the batch's events, marks, fills and account, with event `block_time` used solely for pacing.
